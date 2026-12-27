@@ -965,6 +965,6 @@ const startServer = async () => {
         process.exit(1);
     }
 };
-;module.exports = app;
+module.exports = app;
 
 startServer();
