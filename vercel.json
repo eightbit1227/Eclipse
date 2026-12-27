@@ -1,0 +1,13 @@
+
+eight bit <eightbit1227@gmail.com>
+11:18 PM (0 minutes ago)
+to McMillanVIII
+
+{
+  "rewrites": 
+    {
+      "source": "/(.*)",
+      "destination": "/index.js"
+    }
+  ]
+}
